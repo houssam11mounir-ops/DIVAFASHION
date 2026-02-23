@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gentlmane Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">💋 G S</div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="products.html">Produits</a>
+        <a href="gallery.html">Galerie</a>
+        <a href="contact.html">Contact</a>
+        <a href="#" id="loginBtn">Login</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Bienvenue à Gentlmane Store</h1>
+        <p>Découvrez nos designs uniques et modernes.</p>
+        <button id="paymentBtn" class="btn">Payment</button>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <img src="https://images.unsplash.com/photo-1593032465173-2cfc79d3da08?auto=format&fit=crop&w=800&q=80" alt="Vêtement 1">
+            <p>Vêtements élégants</p>
+        </div>
+        <div class="feature">
+            <img src="https://images.unsplash.com/photo-1602810319954-2c10c8a7d77a?auto=format&fit=crop&w=800&q=80" alt="Vêtement 2">
+            <p>Accessoires modernes</p>
+        </div>
+        <div class="feature">
+            <img src="https://images.unsplash.com/photo-1589191111894-69cbb23b70b3?auto=format&fit=crop&w=800&q=80" alt="Vêtement 3">
+            <p>Style minimaliste</p>
+        </div>
+    </section>
+</main>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button id="loginSubmit">Se connecter</button>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Gentlmane Store. Tous droits réservés.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
